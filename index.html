@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reise Center Berlin – Ihr Reisebüro in Berlin | Pauschalreisen, Flüge & mehr</title>
+  <meta name="description" content="Reise Center Berlin – Ihr erfahrenes Reisebüro in Berlin-Lichtenberg. Pauschalreisen, Flüge, Kreuzfahrten, Visaservice und individuelle Reisen in über 100 Länder. Jetzt beraten lassen!" />
+  <meta name="keywords" content="Reisebüro Berlin, Pauschalreisen Berlin, Flüge buchen Berlin, Kreuzfahrten, Türkei Reise, Ägypten Reise, Visaservice Berlin" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://reise-center-berlin.de/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Reise Center Berlin – Ihr Reisebüro in Berlin" />
+  <meta property="og:description" content="Pauschalreisen, Flüge, Kreuzfahrten & Visaservice. Über 20 Jahre Erfahrung. Persönliche Beratung in Berlin." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://reise-center-berlin.de/" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Reise Center Berlin",
+    "url": "https://reise-center-berlin.de",
+    "telephone": "+49308857660",
+    "email": "info@itp24.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Landsberger Allee 171",
+      "addressLocality": "Berlin",
+      "postalCode": "10369",
+      "addressCountry": "DE"
+    },
+    "openingHours": ["Mo-Fr 10:00-18:00", "Sa 10:00-14:00"],
+    "priceRange": "€€"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="header__inner container">
+    <a href="#" class="logo">
+      <img src="images/logo.png"
+           alt="Reise Center Berlin Logo"
+           onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='flex'"
+           class="logo__img" />
+      <span class="logo__fallback">
+        <span class="logo__icon">✈</span>
+        <span class="logo__text">Reise Center <strong>Berlin</strong></span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#destinations" class="nav__link" data-i18n="nav.destinations">Reiseziele</a>
+      <a href="#offers" class="nav__link" data-i18n="nav.offers">Angebote</a>
+      <a href="#services" class="nav__link" data-i18n="nav.services">Leistungen</a>
+      <a href="#reviews" class="nav__link" data-i18n="nav.reviews">Bewertungen</a>
+      <a href="#contact" class="nav__link" data-i18n="nav.contact">Kontakt</a>
+    </nav>
+
+    <div class="header__actions">
+      <div class="lang-switch" id="langSwitch">
+        <button class="lang-switch__btn" id="langSwitchBtn" aria-label="Sprache wählen">
+          <span id="langCurrent">DE</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="lang-switch__menu" id="langSwitchMenu">
+          <button class="lang-switch__item" data-lang="de">🇩🇪 Deutsch</button>
+          <button class="lang-switch__item" data-lang="ru">🇷🇺 Русский</button>
+          <button class="lang-switch__item" data-lang="en">🇬🇧 English</button>
+        </div>
+      </div>
+
+      <a href="https://wa.me/4915211554189" target="_blank" rel="noopener" class="btn btn--whatsapp header__cta" aria-label="WhatsApp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 6.5a8 8 0 0 0-12.6 9.6L4 21l5-1a8 8 0 0 0 11.4-7.1A8 8 0 0 0 17.5 6.5zM12 19.5a6.4 6.4 0 0 1-3.3-.9l-.2-.1-2.5.6.7-2.4-.2-.3a6.5 6.5 0 1 1 5.5 3.1zm3.5-4.7c-.2-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.4.1l-.6.7c-.1.1-.2.2-.4.1-.4-.2-1.3-.5-2.1-1.3-.7-.7-1.1-1.5-1.3-1.8-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.3 0-.4l-.5-1.2c-.1-.3-.3-.3-.4-.3h-.4c-.1 0-.3 0-.5.2-.2.2-.7.7-.7 1.6 0 1 .7 1.9.8 2 .1.1 1.3 2 3.2 2.7 1.6.6 1.6.5 1.9.5.3 0 .9-.4 1-.7.1-.4.1-.7.1-.8 0-.1-.1-.1-.3-.2z"/></svg>
+        <span data-i18n="nav.whatsapp">WhatsApp</span>
+      </a>
+    </div>
+
+    <button class="burger" id="burger" aria-label="Menü öffnen">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero__bg">
+    <div class="hero__slide active" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80')"></div>
+    <div class="hero__slide" style="background-image:url('https://images.unsplash.com/photo-1533105079780-92b9be482077?w=1920&q=80')"></div>
+    <div class="hero__slide" style="background-image:url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1920&q=80')"></div>
+    <div class="hero__overlay"></div>
+  </div>
+
+  <div class="hero__content container">
+    <div class="hero__badge animate-fadeup">⭐ <span data-i18n="hero.badge">Über 20 Jahre Erfahrung in Berlin</span></div>
+    <h1 class="hero__title animate-fadeup" data-i18n-html="hero.title">Ihre Traumreise<br /><span>wartet auf Sie</span></h1>
+    <p class="hero__subtitle animate-fadeup" data-i18n="hero.subtitle">Pauschalreisen, Flüge & individuelle Touren in über 100 Länder – persönlich beraten von Ihrem Reisebüro in Berlin.</p>
+
+    <div class="hero__search animate-fadeup" id="booking">
+      <form class="search-form" onsubmit="handleSearch(event)">
+        <div class="search-form__grid">
+          <div class="search-form__field">
+            <label data-i18n="search.destination">Reiseziel</label>
+            <select name="destination">
+              <option value="" data-i18n="search.destination.placeholder">Wohin möchten Sie?</option>
+              <option data-i18n="dest.turkey">Türkei</option>
+              <option data-i18n="dest.egypt">Ägypten</option>
+              <option data-i18n="dest.spain">Spanien</option>
+              <option data-i18n="dest.greece">Griechenland</option>
+              <option data-i18n="dest.thailand">Thailand</option>
+              <option data-i18n="dest.italy">Italien</option>
+              <option data-i18n="dest.morocco">Marokko</option>
+              <option data-i18n="dest.cuba">Kuba</option>
+              <option data-i18n="dest.usa">USA</option>
+              <option data-i18n="dest.australia">Australien</option>
+              <option data-i18n="dest.other">Anderes Ziel</option>
+            </select>
+          </div>
+          <div class="search-form__field">
+            <label data-i18n="search.departure">Abreisedatum</label>
+            <input type="date" name="departure" />
+          </div>
+          <div class="search-form__field">
+            <label data-i18n="search.return">Rückreise</label>
+            <input type="date" name="return" />
+          </div>
+          <div class="search-form__field">
+            <label data-i18n="search.travelers">Reisende</label>
+            <select name="travelers">
+              <option data-i18n="travelers.1">1 Person</option>
+              <option data-i18n="travelers.2">2 Personen</option>
+              <option data-i18n="travelers.3">3 Personen</option>
+              <option data-i18n="travelers.4">4 Personen</option>
+              <option data-i18n="travelers.5">5+ Personen</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn--primary btn--lg search-form__btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <span data-i18n="search.submit">Reise finden</span>
+        </button>
+      </form>
+    </div>
+
+    <div class="hero__stats animate-fadeup">
+      <div class="hero__stat"><strong>20+</strong><span data-i18n="stat.experience">Jahre Erfahrung</span></div>
+      <div class="hero__stat"><strong>100+</strong><span data-i18n="stat.destinations">Reiseziele</span></div>
+      <div class="hero__stat"><strong>5.000+</strong><span data-i18n="stat.customers">Zufriedene Kunden</span></div>
+      <div class="hero__stat"><strong>4.8★</strong><span data-i18n="stat.rating">Kundenbewertung</span></div>
+    </div>
+  </div>
+
+  <div class="hero__scroll">
+    <div class="hero__scroll-icon"></div>
+  </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<section class="trust-bar">
+  <div class="container trust-bar__inner">
+    <div class="trust-item">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <span data-i18n="trust.payment">Sicheres Bezahlen</span>
+    </div>
+    <div class="trust-item">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <span data-i18n="trust.advice">Persönliche Beratung</span>
+    </div>
+    <div class="trust-item">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      <span data-i18n="trust.support">24/7 Notfallhilfe</span>
+    </div>
+    <div class="trust-item">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+      <span data-i18n="trust.guarantee">Beste Preisgarantie</span>
+    </div>
+    <div class="trust-item">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg>
+      <span data-i18n="trust.worldwide">Weltweit 100+ Ziele</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DESTINATIONS ===== -->
+<section class="section" id="destinations">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__label" data-i18n="dest.label">Beliebte Reiseziele</span>
+      <h2 class="section__title" data-i18n="dest.title">Entdecken Sie die Welt</h2>
+      <p class="section__desc" data-i18n="dest.desc">Von sonnigen Stränden bis zu kulturellen Metropolen – wir finden das perfekte Reiseziel für Sie</p>
+    </div>
+
+    <div class="destinations__grid">
+      <div class="dest-card dest-card--large reveal" onclick="openModal('Türkei')">
+        <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&q=80')"></div>
+        <div class="dest-card__body">
+          <span class="dest-card__badge" data-i18n="badge.bestseller">Bestseller</span>
+          <h3 class="dest-card__title" data-i18n="dest.turkey">Türkei</h3>
+          <p class="dest-card__desc" data-i18n="dest.turkey.desc">Traumstrände, historische Städte & türkische Gastfreundschaft</p>
+          <div class="dest-card__footer">
+            <span class="dest-card__price"><span data-i18n="price.from">ab</span> <strong>74€</strong></span>
+            <button class="btn btn--outline btn--sm" onclick="openModal('Türkei')" data-i18n="btn.learnmore">Mehr erfahren</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card reveal" onclick="openModal('Ägypten')">
+        <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1539768942893-daf53e448371?w=600&q=80')"></div>
+        <div class="dest-card__body">
+          <h3 class="dest-card__title" data-i18n="dest.egypt">Ägypten</h3>
+          <p class="dest-card__desc" data-i18n="dest.egypt.desc">Pyramiden, Rotes Meer & unvergessliche Wüstenabenteuer</p>
+          <div class="dest-card__footer">
+            <span class="dest-card__price"><span data-i18n="price.from">ab</span> <strong>141€</strong></span>
+            <button class="btn btn--outline btn--sm" onclick="openModal('Ägypten')" data-i18n="btn.inquire">Anfragen</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card reveal" onclick="openModal('Griechenland')">
+        <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1555993539-1732b0258235?w=600&q=80')"></div>
+        <div class="dest-card__body">
+          <h3 class="dest-card__title" data-i18n="dest.greece">Griechenland</h3>
+          <p class="dest-card__desc" data-i18n="dest.greece.desc">Santorin, Mykonos & authentische griechische Küche</p>
+          <div class="dest-card__footer">
+            <span class="dest-card__price"><span data-i18n="price.from">ab</span> <strong>126€</strong></span>
+            <button class="btn btn--outline btn--sm" onclick="openModal('Griechenland')" data-i18n="btn.inquire">Anfragen</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card reveal" onclick="openModal('Spanien')">
+        <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80')"></div>
+        <div class="dest-card__body">
+          <h3 class="dest-card__title" data-i18n="dest.spain">Spanien</h3>
+          <p class="dest-card__desc" data-i18n="dest.spain.desc">Mallorca, Kanaren & lebendige Metropolen wie Barcelona</p>
+          <div class="dest-card__footer">
+            <span class="dest-card__price"><span data-i18n="price.from">ab</span> <strong>70€</strong></span>
+            <button class="btn btn--outline btn--sm" onclick="openModal('Spanien')" data-i18n="btn.inquire">Anfragen</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card reveal" onclick="openModal('Thailand')">
+        <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80')"></div>
+        <div class="dest-card__body">
+          <h3 class="dest-card__title" data-i18n="dest.thailand">Thailand</h3>
+          <p class="dest-card__desc" data-i18n="dest.thailand.desc">Tempel, Dschungel, tropische Inseln & Streetfood</p>
+          <div class="dest-card__footer">
+            <span class="dest-card__price"><span data-i18n="price.from">ab</span> <strong>449€</strong></span>
+            <button class="btn btn--outline btn--sm" onclick="openModal('Thailand')" data-i18n="btn.inquire">Anfragen</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card reveal" onclick="openModal('Italien')">
+        <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=600&q=80')"></div>
+        <div class="dest-card__body">
+          <h3 class="dest-card__title" data-i18n="dest.italy">Italien</h3>
+          <p class="dest-card__desc" data-i18n="dest.italy.desc">Rom, Venedig, Toskana – Kultur, Kunst & Dolce Vita</p>
+          <div class="dest-card__footer">
+            <span class="dest-card__price"><span data-i18n="price.from">ab</span> <strong>45€</strong></span>
+            <button class="btn btn--outline btn--sm" onclick="openModal('Italien')" data-i18n="btn.inquire">Anfragen</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card reveal" onclick="openModal('Marokko')">
+        <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?w=600&q=80')"></div>
+        <div class="dest-card__body">
+          <h3 class="dest-card__title" data-i18n="dest.morocco">Marokko</h3>
+          <p class="dest-card__desc" data-i18n="dest.morocco.desc">Marrakesch, Sahara & bunte Souks voller Düfte</p>
+          <div class="dest-card__footer">
+            <span class="dest-card__price"><span data-i18n="price.from">ab</span> <strong>89€</strong></span>
+            <button class="btn btn--outline btn--sm" onclick="openModal('Marokko')" data-i18n="btn.inquire">Anfragen</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="dest-card reveal" onclick="openModal('Transsib')">
+        <div class="dest-card__img" style="background-image:url('https://images.unsplash.com/photo-1490197415175-074fd86b1fcc?w=600&q=80')"></div>
+        <div class="dest-card__body">
+          <span class="dest-card__badge dest-card__badge--hot" data-i18n="badge.exclusive">Exklusiv</span>
+          <h3 class="dest-card__title" data-i18n="dest.transsib">Transsibirische Eisenbahn</h3>
+          <p class="dest-card__desc" data-i18n="dest.transsib.desc">Baikal, Kamtschatka & das Abenteuer der längsten Bahnstrecke</p>
+          <div class="dest-card__footer">
+            <span class="dest-card__price" data-i18n="price.onrequest">Auf Anfrage</span>
+            <button class="btn btn--outline btn--sm" onclick="openModal('Transsib')" data-i18n="btn.inquire">Anfragen</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-8">
+      <button class="btn btn--ghost btn--lg" onclick="openModal('Alle Ziele')" data-i18n="btn.allDest">Alle Reiseziele anzeigen →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SPECIAL OFFERS ===== -->
+<section class="section section--gray" id="offers">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__label" data-i18n="offers.label">Nur für kurze Zeit</span>
+      <h2 class="section__title" data-i18n="offers.title">Aktuelle Sonderangebote</h2>
+      <p class="section__desc" data-i18n="offers.desc">Exklusive Deals und Last-Minute-Angebote – buchen Sie jetzt und sparen Sie!</p>
+    </div>
+
+    <div class="offers__grid">
+      <div class="offer-card reveal" onclick="openModal('Türkei Antalya')">
+        <div class="offer-card__badge">-30%</div>
+        <div class="offer-card__img" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80')"></div>
+        <div class="offer-card__body">
+          <div class="offer-card__tags">
+            <span class="tag" data-i18n="tag.package">Pauschalreise</span>
+            <span class="tag" data-i18n="tag.nights7">7 Nächte</span>
+          </div>
+          <h3 data-i18n="offer1.title">Türkei – Antalya All Inclusive</h3>
+          <p data-i18n="offer1.desc">Traumurlaub am Mittelmeer – Flug + Hotel + All Inclusive zum Traumpreis</p>
+          <div class="offer-card__price">
+            <span class="old-price">799€</span>
+            <span class="new-price">559€</span>
+            <span class="per-person" data-i18n="price.perperson">/ Person</span>
+          </div>
+          <div class="offer-card__countdown" id="countdown1"></div>
+          <button class="btn btn--primary btn--full" onclick="openModal('Türkei Antalya')" data-i18n="btn.booknow">Jetzt buchen</button>
+        </div>
+      </div>
+
+      <div class="offer-card reveal" onclick="openModal('Ägypten Hurghada')">
+        <div class="offer-card__badge" data-i18n="badge.lastminute">Last Minute</div>
+        <div class="offer-card__img" style="background-image:url('https://images.unsplash.com/photo-1548013146-72479768bada?w=600&q=80')"></div>
+        <div class="offer-card__body">
+          <div class="offer-card__tags">
+            <span class="tag" data-i18n="tag.package">Pauschalreise</span>
+            <span class="tag" data-i18n="tag.nights10">10 Nächte</span>
+          </div>
+          <h3 data-i18n="offer2.title">Ägypten – Hurghada am Roten Meer</h3>
+          <p data-i18n="offer2.desc">Schnorcheln, Entspannen & Tempel entdecken – ein Urlaub für alle Sinne</p>
+          <div class="offer-card__price">
+            <span class="old-price">1.099€</span>
+            <span class="new-price">749€</span>
+            <span class="per-person" data-i18n="price.perperson">/ Person</span>
+          </div>
+          <div class="offer-card__countdown" id="countdown2"></div>
+          <button class="btn btn--primary btn--full" onclick="openModal('Ägypten Hurghada')" data-i18n="btn.booknow">Jetzt buchen</button>
+        </div>
+      </div>
+
+      <div class="offer-card reveal" onclick="openModal('Kreuzfahrt Mittelmeer')">
+        <div class="offer-card__badge offer-card__badge--blue" data-i18n="badge.new">Neu</div>
+        <div class="offer-card__img" style="background-image:url('https://images.unsplash.com/photo-1569429593410-b498b3fb3387?w=600&q=80')"></div>
+        <div class="offer-card__body">
+          <div class="offer-card__tags">
+            <span class="tag" data-i18n="tag.cruise">Kreuzfahrt</span>
+            <span class="tag" data-i18n="tag.nights14">14 Nächte</span>
+          </div>
+          <h3 data-i18n="offer3.title">Mittelmeer-Kreuzfahrt – 5 Länder</h3>
+          <p data-i18n="offer3.desc">Genießen Sie Luxus auf See mit Stopps in Italien, Griechenland, Kroatien & mehr</p>
+          <div class="offer-card__price">
+            <span class="new-price">1.299€</span>
+            <span class="per-person" data-i18n="price.perperson">/ Person</span>
+          </div>
+          <div class="offer-card__countdown" id="countdown3"></div>
+          <button class="btn btn--primary btn--full" onclick="openModal('Kreuzfahrt Mittelmeer')" data-i18n="btn.booknow">Jetzt buchen</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__label" data-i18n="services.label">Was wir bieten</span>
+      <h2 class="section__title" data-i18n="services.title">Unsere Leistungen</h2>
+      <p class="section__desc" data-i18n="services.desc">Vom Flugticket bis zum Visaservice – alles aus einer Hand für Ihre perfekte Reise</p>
+    </div>
+
+    <div class="services__grid">
+      <div class="service-card reveal">
+        <div class="service-card__icon">✈️</div>
+        <h3 data-i18n="service.flights">Flugtickets</h3>
+        <p data-i18n="service.flights.desc">Günstige Flüge weltweit – Economy, Business & First Class von allen großen Airlines</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-card__icon">🏨</div>
+        <h3 data-i18n="service.packages">Pauschalreisen</h3>
+        <p data-i18n="service.packages.desc">Komplette Urlaubspakete mit Flug, Hotel und Transfer – stressfrei und günstig buchen</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-card__icon">🚢</div>
+        <h3 data-i18n="service.cruises">Kreuzfahrten</h3>
+        <p data-i18n="service.cruises.desc">Luxuriöse Kreuzfahrten im Mittelmeer, der Karibik und weltweit zu Top-Preisen</p>
+      </div>
+      <a href="visa.html" class="service-card reveal" style="text-decoration:none;color:inherit">
+        <div class="service-card__icon">📋</div>
+        <h3 data-i18n="service.visa">Visaservice</h3>
+        <p data-i18n="service.visa.desc">Wir unterstützen Sie bei der Visabeantragung für alle Länder – schnell und zuverlässig</p>
+      </a>
+      <div class="service-card reveal">
+        <div class="service-card__icon">🛡️</div>
+        <h3 data-i18n="service.insurance">Reiseversicherung</h3>
+        <p data-i18n="service.insurance.desc">Umfassender Schutz für Ihre Reise – Kranken-, Gepäck- und Stornoschutz</p>
+      </div>
+      <a href="versand.html" class="service-card reveal" style="text-decoration:none;color:inherit">
+        <div class="service-card__icon">📦</div>
+        <h3 data-i18n="service.parcel.title">Paketversand GUS</h3>
+        <p data-i18n="service.parcel.desc">Zuverlässiger Paketversand nach Russland, Kasachstan, Kirgisistan und Ukraine</p>
+      </a>
+      <div class="service-card reveal">
+        <div class="service-card__icon">🚌</div>
+        <h3 data-i18n="service.bus">Bus & Bahn</h3>
+        <p data-i18n="service.bus.desc">Bustickets und Zugtickets nach ganz Europa – komfortabel und preiswert reisen</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-card__icon">💳</div>
+        <h3 data-i18n="service.credit">Reisekredit</h3>
+        <p data-i18n="service.credit.desc">Flexible Finanzierungsmöglichkeiten – Ihre Traumreise jetzt, bezahlen später</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section class="why-us">
+  <div class="container why-us__inner">
+    <div class="why-us__content reveal">
+      <span class="section__label" data-i18n="why.label">Warum Reise Center Berlin?</span>
+      <h2 class="section__title" data-i18n-html="why.title">Ihr vertrauensvoller<br/>Reisepartner seit über 20 Jahren</h2>
+      <p data-i18n="why.desc">Als etabliertes Reisebüro in Berlin-Lichtenberg kennen wir die Bedürfnisse unserer Kunden genau. Wir bieten nicht nur günstige Preise, sondern auch persönliche Beratung auf Deutsch, Russisch und anderen Sprachen.</p>
+
+      <ul class="why-us__list">
+        <li>
+          <span class="why-us__check">✓</span>
+          <div>
+            <strong data-i18n="why.1.title">Mehrsprachige Beratung</strong>
+            <p data-i18n="why.1.desc">Wir sprechen Deutsch, Russisch und weitere Sprachen für Ihre optimale Betreuung</p>
+          </div>
+        </li>
+        <li>
+          <span class="why-us__check">✓</span>
+          <div>
+            <strong data-i18n="why.2.title">Keine versteckten Gebühren</strong>
+            <p data-i18n="why.2.desc">Transparente Preise ohne böse Überraschungen – was Sie sehen, ist was Sie zahlen</p>
+          </div>
+        </li>
+        <li>
+          <span class="why-us__check">✓</span>
+          <div>
+            <strong data-i18n="why.3.title">Individuelle Reiseplanung</strong>
+            <p data-i18n="why.3.desc">Maßgeschneiderte Reiserouten nach Ihren Wünschen und Ihrem Budget</p>
+          </div>
+        </li>
+        <li>
+          <span class="why-us__check">✓</span>
+          <div>
+            <strong data-i18n="why.4.title">Notfallunterstützung rund um die Uhr</strong>
+            <p data-i18n="why.4.desc">Im Ausland etwas passiert? Wir sind für Sie da – 24 Stunden, 7 Tage die Woche</p>
+          </div>
+        </li>
+      </ul>
+
+      <button class="btn btn--primary btn--lg" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-i18n="btn.freeAdvice">
+        Kostenlose Beratung anfragen
+      </button>
+    </div>
+
+    <div class="why-us__visual reveal">
+      <div class="why-us__img-wrap">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80" alt="Reiseberatung im Büro" loading="lazy" />
+        <div class="why-us__badge-float">
+          <div class="why-us__badge-num">4.8</div>
+          <div class="why-us__badge-stars">★★★★★</div>
+          <div class="why-us__badge-text" data-i18n="why.googleReview">Google Bewertung</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== REVIEWS ===== -->
+<section class="section section--gray" id="reviews">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__label" data-i18n="reviews.label">Was unsere Kunden sagen</span>
+      <h2 class="section__title" data-i18n="reviews.title">Kundenbewertungen</h2>
+      <p class="section__desc" data-i18n="reviews.desc">Über 5.000 zufriedene Reisende vertrauen uns – lesen Sie ihre Erfahrungen</p>
+    </div>
+
+    <div class="reviews__stars-summary reveal">
+      <div class="reviews__overall">
+        <span class="reviews__score">4.8</span>
+        <div class="reviews__stars">★★★★★</div>
+        <span class="reviews__count" data-i18n="reviews.count">Basierend auf 320+ Bewertungen</span>
+      </div>
+      <div class="reviews__bars">
+        <div class="reviews__bar"><span>5★</span><div class="bar"><div class="bar__fill" style="width:82%"></div></div><span>82%</span></div>
+        <div class="reviews__bar"><span>4★</span><div class="bar"><div class="bar__fill" style="width:12%"></div></div><span>12%</span></div>
+        <div class="reviews__bar"><span>3★</span><div class="bar"><div class="bar__fill" style="width:4%"></div></div><span>4%</span></div>
+        <div class="reviews__bar"><span>2★</span><div class="bar"><div class="bar__fill" style="width:1%"></div></div><span>1%</span></div>
+        <div class="reviews__bar"><span>1★</span><div class="bar"><div class="bar__fill" style="width:1%"></div></div><span>1%</span></div>
+      </div>
+    </div>
+
+    <div class="reviews__grid">
+      <div class="review-card reveal">
+        <div class="review-card__header">
+          <div class="review-card__avatar">АК</div>
+          <div>
+            <strong>Anna K.</strong>
+            <p>Berlin • Mai 2024</p>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+        </div>
+        <p class="review-card__text">„Wir haben unseren Türkei-Urlaub über Reise Center Berlin gebucht und waren begeistert! Alles hat perfekt geklappt – vom Flug bis zum Hotel. Die Beratung war sehr persönlich und kompetent. Absolute Empfehlung!"</p>
+        <span class="review-card__trip">Türkei – Antalya, 7 Nächte</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-card__header">
+          <div class="review-card__avatar" style="background:#10b981">МВ</div>
+          <div>
+            <strong>Михаил В.</strong>
+            <p>Berlin • März 2024</p>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+        </div>
+        <p class="review-card__text">„Отличное агентство! Помогли с визой и забронировали отличный тур в Египет. Персонал говорит по-русски, всё объяснили подробно. Цены честные, без скрытых доплат. Обязательно вернусь!"</p>
+        <span class="review-card__trip">Ägypten – Hurghada, 10 Nächte</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-card__header">
+          <div class="review-card__avatar" style="background:#8b5cf6">SL</div>
+          <div>
+            <strong>Sandra L.</strong>
+            <p>Berlin • Januar 2024</p>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+        </div>
+        <p class="review-card__text">„Die Kreuzfahrt ins Mittelmeer war ein Traum! Herr Müller vom Reise Center hat uns ausgezeichnet beraten und das perfekte Schiff für uns gefunden. Alles war reibungslos. Wir kommen definitiv wieder!"</p>
+        <span class="review-card__trip">Mittelmeer-Kreuzfahrt, 14 Nächte</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-card__header">
+          <div class="review-card__avatar" style="background:#f59e0b">TM</div>
+          <div>
+            <strong>Thomas M.</strong>
+            <p>Berlin • Februar 2024</p>
+          </div>
+          <div class="review-card__stars">★★★★☆</div>
+        </div>
+        <p class="review-card__text">„Sehr freundliches und kompetentes Team. Haben uns eine tolle Griechenland-Reise organisiert. Kleine Wartzeit beim Visaservice, aber insgesamt sehr zufrieden. Preis-Leistung stimmt absolut."</p>
+        <span class="review-card__trip">Griechenland – Kreta, 7 Nächte</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-card__header">
+          <div class="review-card__avatar" style="background:#ef4444">ОП</div>
+          <div>
+            <strong>Ольга П.</strong>
+            <p>Berlin • April 2024</p>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+        </div>
+        <p class="review-card__text">„Лучшее туристическое агентство в Берлине! Всегда помогут, подберут лучший вариант. Летали в Таиланд – всё было организовано на высшем уровне. Трансфер, отель, экскурсии – всё включено!"</p>
+        <span class="review-card__trip">Thailand – Phuket, 14 Nächte</span>
+      </div>
+
+      <div class="review-card reveal">
+        <div class="review-card__header">
+          <div class="review-card__avatar" style="background:#06b6d4">JS</div>
+          <div>
+            <strong>Julia S.</strong>
+            <p>Berlin • Juni 2024</p>
+          </div>
+          <div class="review-card__stars">★★★★★</div>
+        </div>
+        <p class="review-card__text">„Spontane Last-Minute-Buchung nach Spanien – das Team hat alles innerhalb von 2 Stunden organisiert! Toller Service, faire Preise und immer erreichbar. Ich bin wirklich beeindruckt. Danke!"</p>
+        <span class="review-card__trip">Spanien – Mallorca, 5 Nächte</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKING FORM ===== -->
+<section class="section booking-section" id="booking-form">
+  <div class="container">
+    <div class="booking-inner">
+      <div class="booking-info reveal">
+        <span class="section__label" data-i18n="booking.label">Kostenlose Beratung</span>
+        <h2 class="section__title" style="color:white" data-i18n="booking.title">Ihre Traumreise beginnt hier</h2>
+        <p style="color:rgba(255,255,255,0.85); margin-bottom:2rem" data-i18n="booking.desc">Füllen Sie das Formular aus – wir melden uns innerhalb von 2 Stunden bei Ihnen mit einem maßgeschneiderten Angebot.</p>
+
+        <div class="booking-contacts">
+          <a href="https://wa.me/4915211554189" target="_blank" rel="noopener" class="booking-contact-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 6.5a8 8 0 0 0-12.6 9.6L4 21l5-1a8 8 0 0 0 11.4-7.1A8 8 0 0 0 17.5 6.5zM12 19.5a6.4 6.4 0 0 1-3.3-.9l-.2-.1-2.5.6.7-2.4-.2-.3a6.5 6.5 0 1 1 5.5 3.1zm3.5-4.7c-.2-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.4.1l-.6.7c-.1.1-.2.2-.4.1-.4-.2-1.3-.5-2.1-1.3-.7-.7-1.1-1.5-1.3-1.8-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.3 0-.4l-.5-1.2c-.1-.3-.3-.3-.4-.3h-.4c-.1 0-.3 0-.5.2-.2.2-.7.7-.7 1.6 0 1 .7 1.9.8 2 .1.1 1.3 2 3.2 2.7 1.6.6 1.6.5 1.9.5.3 0 .9-.4 1-.7.1-.4.1-.7.1-.8 0-.1-.1-.1-.3-.2z"/></svg>
+            WhatsApp: +49 152 11554189
+          </a>
+          <a href="tel:+49308857660" class="booking-contact-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+            +49 (0)30 885766-0
+          </a>
+          <a href="mailto:info@itp24.com" class="booking-contact-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@itp24.com
+          </a>
+          <a href="https://instagram.com/lena.reiseagent007" target="_blank" rel="noopener" class="booking-contact-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            @lena.reiseagent007
+          </a>
+          <div class="booking-contact-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Landsberger Allee 171, 10369 Berlin
+          </div>
+          <div class="booking-contact-item">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span data-i18n="booking.hours">Büro: Mo–Fr 10–18 Uhr, Sa 10–14 Uhr</span>
+          </div>
+          <div class="booking-contact-item" style="color:#25D366">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 6.5a8 8 0 0 0-12.6 9.6L4 21l5-1a8 8 0 0 0 11.4-7.1A8 8 0 0 0 17.5 6.5zM12 19.5a6.4 6.4 0 0 1-3.3-.9l-.2-.1-2.5.6.7-2.4-.2-.3a6.5 6.5 0 1 1 5.5 3.1zm3.5-4.7c-.2-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.4.1l-.6.7c-.1.1-.2.2-.4.1-.4-.2-1.3-.5-2.1-1.3-.7-.7-1.1-1.5-1.3-1.8-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.3 0-.4l-.5-1.2c-.1-.3-.3-.3-.4-.3h-.4c-.1 0-.3 0-.5.2-.2.2-.7.7-.7 1.6 0 1 .7 1.9.8 2 .1.1 1.3 2 3.2 2.7 1.6.6 1.6.5 1.9.5.3 0 .9-.4 1-.7.1-.4.1-.7.1-.8 0-.1-.1-.1-.3-.2z"/></svg>
+            <span data-i18n="booking.hours247">WhatsApp & Instagram: rund um die Uhr, 7 Tage die Woche</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="booking-form reveal" id="contactForm" onsubmit="handleBooking(event)">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fname" data-i18n="form.firstname">Vorname *</label>
+            <input type="text" id="fname" name="fname" required placeholder="Max" />
+          </div>
+          <div class="form-field">
+            <label for="lname" data-i18n="form.lastname">Nachname *</label>
+            <input type="text" id="lname" name="lname" required placeholder="Mustermann" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="email" data-i18n="form.email">E-Mail *</label>
+            <input type="email" id="email" name="email" required placeholder="max@email.de" />
+          </div>
+          <div class="form-field">
+            <label for="phone" data-i18n="form.phone">Telefon</label>
+            <input type="tel" id="phone" name="phone" placeholder="+49 30 ..." />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="destination2" data-i18n="form.destination">Gewünschtes Reiseziel *</label>
+          <select id="destination2" name="destination" required>
+            <option value="" data-i18n="form.pleaseselect">Bitte wählen...</option>
+            <option data-i18n="dest.turkey">Türkei</option>
+            <option data-i18n="dest.egypt">Ägypten</option>
+            <option data-i18n="dest.spainfull">Spanien / Kanaren / Balearen</option>
+            <option data-i18n="dest.greece">Griechenland</option>
+            <option data-i18n="dest.thailand">Thailand</option>
+            <option data-i18n="dest.italy">Italien</option>
+            <option data-i18n="dest.cruise">Kreuzfahrt</option>
+            <option data-i18n="dest.morocco">Marokko</option>
+            <option data-i18n="dest.usa">USA</option>
+            <option data-i18n="dest.cuba">Kuba</option>
+            <option data-i18n="dest.australia">Australien</option>
+            <option data-i18n="dest.transsib">Transsibirische Eisenbahn</option>
+            <option data-i18n="dest.other">Anderes Ziel</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="budget" data-i18n="form.budget">Budget pro Person</label>
+            <select id="budget" name="budget">
+              <option data-i18n="budget.1">Bis 500€</option>
+              <option data-i18n="budget.2">500€ – 1.000€</option>
+              <option data-i18n="budget.3">1.000€ – 2.000€</option>
+              <option data-i18n="budget.4">2.000€ – 3.000€</option>
+              <option data-i18n="budget.5">Über 3.000€</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="travelers2" data-i18n="form.travelers">Anzahl Reisende</label>
+            <select id="travelers2" name="travelers">
+              <option data-i18n="travelers.1">1 Person</option>
+              <option data-i18n="travelers.2">2 Personen</option>
+              <option data-i18n="travelers.34">3–4 Personen</option>
+              <option data-i18n="travelers.5plus">5+ Personen / Gruppe</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="message" data-i18n="form.message">Ihre Wünsche & Anmerkungen</label>
+          <textarea id="message" name="message" rows="3" placeholder="Teilen Sie uns Ihre besonderen Wünsche mit..." data-i18n-placeholder="form.message.placeholder"></textarea>
+        </div>
+        <label class="checkbox-label">
+          <input type="checkbox" required />
+          <span data-i18n-html="form.privacy">Ich stimme der <a href="datenschutz.html" style="color:var(--primary)">Datenschutzerklärung</a> zu *</span>
+        </label>
+        <button type="submit" class="btn btn--primary btn--full btn--lg" data-i18n="btn.freeAdviceIcon">
+          Kostenlose Beratung anfragen ✈
+        </button>
+        <div class="form-success" id="formSuccess" data-i18n="form.success">
+          ✅ Vielen Dank! Wir melden uns innerhalb von 2 Stunden bei Ihnen.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section__header">
+      <span class="section__label" data-i18n="contact.label">Wo wir sind</span>
+      <h2 class="section__title" data-i18n="contact.title">Besuchen Sie uns in Berlin</h2>
+    </div>
+
+    <div class="contact__grid">
+      <div class="contact__info reveal">
+        <div class="contact__item">
+          <div class="contact__icon">📍</div>
+          <div>
+            <strong data-i18n="contact.address">Adresse</strong>
+            <p>Landsberger Allee 171<br />10369 Berlin-Lichtenberg</p>
+            <a href="https://maps.google.com/?q=Landsberger+Allee+171+Berlin" target="_blank" class="contact__link" data-i18n="contact.openmaps">In Google Maps öffnen →</a>
+          </div>
+        </div>
+        <div class="contact__item">
+          <div class="contact__icon">📞</div>
+          <div>
+            <strong data-i18n="contact.phone">Telefon</strong>
+            <p><a href="tel:+49308857660">+49 (0)30 885766-0</a></p>
+          </div>
+        </div>
+        <div class="contact__item">
+          <div class="contact__icon">💬</div>
+          <div>
+            <strong>WhatsApp</strong>
+            <p><a href="https://wa.me/4915211554189" target="_blank" rel="noopener">+49 152 11554189</a> — <span style="color:#25D366;font-weight:600" data-i18n="contact.247">24/7 erreichbar</span></p>
+          </div>
+        </div>
+        <div class="contact__item">
+          <div class="contact__icon">✉️</div>
+          <div>
+            <strong data-i18n="contact.email">E-Mail</strong>
+            <p><a href="mailto:info@itp24.com">info@itp24.com</a></p>
+          </div>
+        </div>
+        <div class="contact__item">
+          <div class="contact__icon">📷</div>
+          <div>
+            <strong>Instagram</strong>
+            <p><a href="https://instagram.com/lena.reiseagent007" target="_blank" rel="noopener">@lena.reiseagent007</a> — <span style="color:#25D366;font-weight:600" data-i18n="contact.247">24/7 erreichbar</span></p>
+          </div>
+        </div>
+        <div class="contact__item">
+          <div class="contact__icon">🕐</div>
+          <div>
+            <strong data-i18n="contact.hours">Büro-Öffnungszeiten</strong>
+            <p data-i18n-html="contact.hours.detail">Mo–Fr: 10:00–18:00 Uhr<br />(Mittagspause 14:00–15:00)<br />Sa: 10:00–14:00 Uhr</p>
+            <p style="font-size:.82rem;color:var(--text-muted);margin-top:.35rem" data-i18n="contact.hours.note">Per WhatsApp & Instagram erreichen Sie uns rund um die Uhr – wir antworten so schnell wie möglich.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact__map reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2426.9!2d13.4770!3d52.5186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a84e3f2d8e1b9b%3A0x0!2sLandsberger+Allee+171%2C+10369+Berlin!5e0!3m2!1sde!2sde!4v1234567890"
+          width="100%"
+          height="400"
+          style="border:0; border-radius:16px;"
+          allowfullscreen=""
+          loading="lazy"
+          title="Reise Center Berlin Standort">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#" class="logo logo--white">
+        <img src="images/logo.png" alt="Reise Center Berlin Logo"
+             onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='flex'"
+             class="logo__img logo__img--footer" />
+        <span class="logo__fallback">
+          <span class="logo__icon">✈</span>
+          <span class="logo__text">Reise Center <strong>Berlin</strong></span>
+        </span>
+      </a>
+      <p data-i18n="footer.about">Ihr persönliches Reisebüro in Berlin seit über 20 Jahren. Wir machen Ihren Traumurlaub wahr.</p>
+      <div class="footer__social">
+        <a href="https://wa.me/4915211554189" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-btn social-btn--whatsapp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 6.5a8 8 0 0 0-12.6 9.6L4 21l5-1a8 8 0 0 0 11.4-7.1A8 8 0 0 0 17.5 6.5zM12 19.5a6.4 6.4 0 0 1-3.3-.9l-.2-.1-2.5.6.7-2.4-.2-.3a6.5 6.5 0 1 1 5.5 3.1z"/></svg>
+        </a>
+        <a href="https://instagram.com/lena.reiseagent007" target="_blank" rel="noopener" aria-label="Instagram" class="social-btn social-btn--instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="tel:+49308857660" aria-label="Telefon" class="social-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4 data-i18n="footer.destinations">Reiseziele</h4>
+      <ul>
+        <li><a href="#destinations" data-i18n="dest.turkey">Türkei</a></li>
+        <li><a href="#destinations" data-i18n="dest.egypt">Ägypten</a></li>
+        <li><a href="#destinations" data-i18n="dest.greece">Griechenland</a></li>
+        <li><a href="#destinations" data-i18n="dest.spain">Spanien</a></li>
+        <li><a href="#destinations" data-i18n="dest.thailand">Thailand</a></li>
+        <li><a href="#destinations" data-i18n="dest.italy">Italien</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4 data-i18n="footer.services">Leistungen</h4>
+      <ul>
+        <li><a href="#services" data-i18n="service.packages">Pauschalreisen</a></li>
+        <li><a href="#services" data-i18n="service.flights">Flugtickets</a></li>
+        <li><a href="#services" data-i18n="service.cruises">Kreuzfahrten</a></li>
+        <li><a href="visa.html" data-i18n="service.visa">Visaservice</a></li>
+        <li><a href="versand.html" data-i18n="service.parcel.title">Paketversand GUS</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h4 data-i18n="footer.contact">Kontakt</h4>
+      <ul>
+        <li>Landsberger Allee 171</li>
+        <li>10369 Berlin</li>
+        <li><a href="tel:+49308857660">+49 30 885766-0</a></li>
+        <li><a href="https://wa.me/4915211554189" target="_blank" rel="noopener">WhatsApp: +49 152 11554189</a></li>
+        <li><a href="mailto:info@itp24.com">info@itp24.com</a></li>
+        <li><a href="https://instagram.com/lena.reiseagent007" target="_blank" rel="noopener">@lena.reiseagent007</a></li>
+        <li data-i18n="footer.hours0" style="color:#25D366;font-weight:600">WhatsApp & Instagram: 24/7</li>
+        <li data-i18n="footer.hours1">Büro: Mo–Fr 10–18 Uhr</li>
+        <li data-i18n="footer.hours2">Büro: Sa 10–14 Uhr</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p data-i18n="footer.rights">© 2024 Reise Center Berlin – itp24.com. Alle Rechte vorbehalten.</p>
+      <div class="footer__links">
+        <a href="impressum.html" data-i18n="footer.impressum">Impressum</a>
+        <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== MODAL ===== -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+  <div class="modal" onclick="event.stopPropagation()">
+    <button class="modal__close" onclick="closeModal()">✕</button>
+    <h3 id="modalTitle" data-i18n="modal.title">Reiseanfrage</h3>
+    <p data-i18n-html="modal.text">Wir beraten Sie gerne zu Ihrer Reise nach <strong id="modalDest"></strong>. Rufen Sie uns an oder schreiben Sie uns!</p>
+    <div style="margin:1.5rem 0">
+      <a href="https://wa.me/4915211554189" target="_blank" rel="noopener" class="btn btn--whatsapp btn--full" style="margin-bottom:.75rem">
+        💬 WhatsApp: +49 152 11554189
+      </a>
+      <a href="tel:+49308857660" class="btn btn--primary btn--full" style="margin-bottom:.75rem">
+        <span data-i18n="modal.call">📞 Jetzt anrufen: +49 30 885766-0</span>
+      </a>
+      <a href="mailto:info@itp24.com" class="btn btn--outline btn--full">
+        <span data-i18n="modal.email">✉ E-Mail schreiben</span>
+      </a>
+    </div>
+    <p style="font-size:.85rem;color:var(--text-muted);text-align:center" data-i18n="booking.hours">Büro: Mo–Fr 10–18 Uhr, Sa 10–14 Uhr</p>
+    <p style="font-size:.8rem;color:#25D366;text-align:center;font-weight:600;margin-top:.35rem" data-i18n="booking.hours247">WhatsApp & Instagram: rund um die Uhr, 7 Tage die Woche</p>
+  </div>
+</div>
+
+<!-- ===== FLOATING CTA GROUP ===== -->
+<div class="floating-group" id="floatingGroup">
+  <a href="tel:+49308857660" class="floating-cta floating-cta--phone" id="floatingPhone" aria-label="Anrufen">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+  </a>
+  <a href="https://wa.me/4915211554189" target="_blank" rel="noopener" class="floating-cta floating-cta--whatsapp" id="floatingCta" aria-label="WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 6.5a8 8 0 0 0-12.6 9.6L4 21l5-1a8 8 0 0 0 11.4-7.1A8 8 0 0 0 17.5 6.5zM12 19.5a6.4 6.4 0 0 1-3.3-.9l-.2-.1-2.5.6.7-2.4-.2-.3a6.5 6.5 0 1 1 5.5 3.1zm3.5-4.7c-.2-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.4.1l-.6.7c-.1.1-.2.2-.4.1-.4-.2-1.3-.5-2.1-1.3-.7-.7-1.1-1.5-1.3-1.8-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.3 0-.4l-.5-1.2c-.1-.3-.3-.3-.4-.3h-.4c-.1 0-.3 0-.5.2-.2.2-.7.7-.7 1.6 0 1 .7 1.9.8 2 .1.1 1.3 2 3.2 2.7 1.6.6 1.6.5 1.9.5.3 0 .9-.4 1-.7.1-.4.1-.7.1-.8 0-.1-.1-.1-.3-.2z"/></svg>
+  </a>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Nach oben">↑</button>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

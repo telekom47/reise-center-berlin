@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paketversand nach Russland, Kasachstan, Ukraine & Kirgisistan – Reise Center Berlin</title>
+  <meta name="description" content="Paketversand aus Berlin nach Russland, Kasachstan, Ukraine und Kirgisistan. Aktuelle Preise, Gewichtsklassen, Zollbestimmungen und Hinweise zur Zollerklärung." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .svc-hero { padding: 9rem 0 3rem; background: linear-gradient(135deg,#0f172a 0%,#1e3a5f 60%,#0f172a 100%); color: white; }
+    .svc-hero h1 { font-family:'Playfair Display',serif; font-size: clamp(2rem,4vw,2.75rem); margin-bottom: .75rem; }
+    .svc-hero p { color: rgba(255,255,255,.8); max-width: 640px; }
+    .svc-section { padding: 3.5rem 0; }
+    .svc-section h2 { font-family:'Playfair Display',serif; font-size: 1.6rem; color: var(--dark); margin-bottom: 1.25rem; }
+    .price-table { width: 100%; border-collapse: collapse; background: white; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); margin-bottom: 1.25rem; }
+    .price-table th, .price-table td { padding: .85rem 1.1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: .9rem; }
+    .price-table th { background: var(--primary-light); color: var(--primary); font-weight: 700; }
+    .price-table tr:last-child td { border-bottom: none; }
+    .price-table strong { color: var(--primary); }
+    .country-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; }
+    .country-card { background: var(--bg-gray); border-radius: var(--radius-lg); padding: 1.75rem; }
+    .country-card h3 { font-size: 1.15rem; color: var(--dark); margin-bottom: 1rem; display: flex; align-items: center; gap: .5rem; }
+    .country-card .note { font-size: .85rem; color: var(--text-muted); margin-top: .75rem; line-height: 1.6; }
+    .info-box { background: var(--primary-light); border-left: 4px solid var(--primary); border-radius: 10px; padding: 1.25rem 1.5rem; margin-bottom: 1.25rem; }
+    .info-box h4 { color: var(--dark); margin-bottom: .5rem; font-size: 1rem; }
+    .info-box p, .info-box li { font-size: .9rem; color: var(--text); }
+    .forbidden-list { columns: 2; column-gap: 2rem; font-size: .88rem; color: var(--text); line-height: 1.8; }
+    .forbidden-list li { margin-bottom: .4rem; }
+    .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; margin-bottom: 2rem; }
+    .step { background: white; border-radius: var(--radius-lg); padding: 1.5rem; box-shadow: var(--shadow); text-align: center; }
+    .step__num { width: 40px; height: 40px; border-radius: 50%; background: var(--primary); color: white; display: flex; align-items: center; justify-content: center; font-weight: 800; margin: 0 auto 1rem; }
+    .back-link { display:inline-flex; align-items:center; gap:.5rem; color:var(--primary); font-weight:600; }
+    .cta-box { background: var(--dark); border-radius: var(--radius-lg); padding: 2.5rem; text-align: center; color: white; }
+    .cta-box h3 { font-family:'Playfair Display',serif; font-size: 1.5rem; margin-bottom: .5rem; }
+    .cta-box p { color: rgba(255,255,255,.75); margin-bottom: 1.5rem; }
+    .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+    @media (max-width: 700px) { .country-grid, .steps { grid-template-columns: 1fr; } .forbidden-list { columns: 1; } }
+  </style>
+</head>
+<body>
+
+<header class="header scrolled" id="header">
+  <div class="header__inner container">
+    <a href="index.html" class="logo">
+      <img src="images/logo.png" alt="Reise Center Berlin Logo"
+           onerror="this.onerror=null; this.style.display='none'; this.nextElementSibling.style.display='flex'"
+           class="logo__img" />
+      <span class="logo__fallback">
+        <span class="logo__icon">✈</span>
+        <span class="logo__text">Reise Center <strong>Berlin</strong></span>
+      </span>
+    </a>
+    <div class="header__actions">
+      <div class="lang-switch" id="langSwitch">
+        <button class="lang-switch__btn" id="langSwitchBtn" aria-label="Sprache wählen">
+          <span id="langCurrent">DE</span>
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="lang-switch__menu" id="langSwitchMenu">
+          <button class="lang-switch__item" data-lang="de">🇩🇪 Deutsch</button>
+          <button class="lang-switch__item" data-lang="ru">🇷🇺 Русский</button>
+          <button class="lang-switch__item" data-lang="en">🇬🇧 English</button>
+        </div>
+      </div>
+      <a href="https://wa.me/4915211554189" target="_blank" rel="noopener" class="btn btn--whatsapp header__cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 6.5a8 8 0 0 0-12.6 9.6L4 21l5-1a8 8 0 0 0 11.4-7.1A8 8 0 0 0 17.5 6.5zM12 19.5a6.4 6.4 0 0 1-3.3-.9l-.2-.1-2.5.6.7-2.4-.2-.3a6.5 6.5 0 1 1 5.5 3.1zm3.5-4.7c-.2-.1-1.2-.6-1.4-.6-.2-.1-.3-.1-.4.1l-.6.7c-.1.1-.2.2-.4.1-.4-.2-1.3-.5-2.1-1.3-.7-.7-1.1-1.5-1.3-1.8-.1-.2 0-.3.1-.4l.5-.6c.1-.2.1-.3 0-.4l-.5-1.2c-.1-.3-.3-.3-.4-.3h-.4c-.1 0-.3 0-.5.2-.2.2-.7.7-.7 1.6 0 1 .7 1.9.8 2 .1.1 1.3 2 3.2 2.7 1.6.6 1.6.5 1.9.5.3 0 .9-.4 1-.7.1-.4.1-.7.1-.8 0-.1-.1-.1-.3-.2z"/></svg>
+        <span data-i18n="nav.whatsapp">WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<section class="svc-hero">
+  <div class="container">
+    <a href="index.html#services" class="back-link" style="color:#fed7aa;margin-bottom:1.5rem;display:inline-flex" data-i18n="versand.back">← Zurück zu den Leistungen</a>
+    <h1 data-i18n="versand.h1">📦 Paketversand nach Russland, Kasachstan, Ukraine & Kirgisistan</h1>
+    <p data-i18n="versand.intro">Zuverlässiger und günstiger Paketversand aus Berlin in die GUS-Staaten. Persönliche Annahme, faire Preise und langjährige Erfahrung seit 2003.</p>
+  </div>
+</section>
+
+<section class="svc-section">
+  <div class="container">
+    <h2 data-i18n="versand.howtitle">So funktioniert der Versand</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step__num">1</div>
+        <strong data-i18n="versand.step1.title">Paket vorbereiten</strong>
+        <p style="font-size:.875rem;color:var(--text-muted);margin-top:.5rem" data-i18n="versand.step1.desc">Packen Sie Ihr Paket (max. 60×60×90 cm, Seitensumme max. 210 cm) und füllen Sie die Zollerklärung (CN23) aus.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">2</div>
+        <strong data-i18n="versand.step2.title">Bei uns abgeben</strong>
+        <p style="font-size:.875rem;color:var(--text-muted);margin-top:.5rem" data-i18n="versand.step2.desc">Bringen Sie das Paket zu uns nach Landsberger Allee 171, 10369 Berlin, und bezahlen Sie direkt vor Ort.</p>
+      </div>
+      <div class="step">
+        <div class="step__num">3</div>
+        <strong data-i18n="versand.step3.title">Versand & Tracking</strong>
+        <p style="font-size:.875rem;color:var(--text-muted);margin-top:.5rem" data-i18n="versand.step3.desc">Sie erhalten eine Quittung mit Trackingnummer. Lieferzeit: ca. 3–6 Wochen je nach Zielland.</p>
+      </div>
+    </div>
+
+    <div class="info-box" style="background:var(--bg-gray);border-left-color:var(--secondary)">
+      <h4 data-i18n="versand.alt.title">📮 Alternative: Abgabe direkt bei der Post</h4>
+      <p data-i18n="versand.alt.desc">
+        Sie müssen Ihr Paket nicht persönlich zu uns bringen. Sie können es auch bequem bei einer
+        beliebigen Postfiliale aufgeben – mit dem von uns ausgestellten Lieferschein / der Versandquittung.
+        Das Paket geht zunächst an unser Büro in der Landsberger Allee 171, wird dort geprüft und verzollt
+        und von uns gesammelt in die Russische Föderation und die anderen GUS-Staaten weiterversendet.
+        Sprechen Sie uns einfach vorab an, damit wir Ihnen den passenden Lieferschein ausstellen können.
+      </p>
+    </div>
+
+    <h2 data-i18n="versand.pricetitle">Aktuelle Preise nach Gewicht</h2>
+    <div class="country-grid">
+      <div class="country-card">
+        <h3>🇷🇺 <span data-i18n="dest.russia">Russland</span></h3>
+        <table class="price-table">
+          <tr><th data-i18n="versand.weight">Gewicht</th><th data-i18n="versand.price">Preis</th></tr>
+          <tr><td><span data-i18n="versand.upto">bis</span> 2 kg</td><td><strong>30 €</strong></td></tr>
+          <tr><td>2 – 5 kg</td><td><strong>41 €</strong></td></tr>
+          <tr><td>5 – 10 kg</td><td><strong>48 €</strong></td></tr>
+          <tr><td>10 – 15 kg</td><td><strong>58 €</strong></td></tr>
+          <tr><td>15 – 20 kg</td><td><strong>65 €</strong></td></tr>
+        </table>
+        <p class="note" data-i18n="versand.ru.note">Lieferzeit: 3–6 Wochen ab Versanddatum. Maximale Paketgröße: 60×60×90 cm (Seitensumme max. 210 cm).</p>
+      </div>
+
+      <div class="country-card">
+        <h3>🇰🇿 <span data-i18n="dest.kazakhstan">Kasachstan</span></h3>
+        <table class="price-table">
+          <tr><th data-i18n="versand.weight">Gewicht</th><th data-i18n="versand.price">Preis</th></tr>
+          <tr><td><span data-i18n="versand.upto">bis</span> 2 kg</td><td><strong>31 €</strong></td></tr>
+          <tr><td>2 – 5 kg</td><td><strong>41 €</strong></td></tr>
+          <tr><td>5 – 10 kg</td><td><strong>51 €</strong></td></tr>
+          <tr><td>10 – 15 kg</td><td><strong>69 €</strong></td></tr>
+          <tr><td>15 – 20 kg</td><td><strong>86 €</strong></td></tr>
+        </table>
+        <p class="note" data-i18n="versand.kz.note">Lieferzeit: 3–6 Wochen ab Versanddatum. Lieferung in alle Regionen Kasachstans.</p>
+      </div>
+
+      <div class="country-card">
+        <h3>🇺🇦 <span data-i18n="dest.ukraine">Ukraine</span></h3>
+        <table class="price-table">
+          <tr><th data-i18n="versand.weight">Gewicht</th><th data-i18n="versand.price">Preis</th></tr>
+          <tr><td><span data-i18n="versand.upto">bis</span> 2 kg</td><td><strong>19 €</strong></td></tr>
+          <tr><td>2 – 5 kg</td><td><strong>29 €</strong></td></tr>
+          <tr><td>5 – 10 kg</td><td><strong>34 €</strong></td></tr>
+          <tr><td>10 – 15 kg</td><td><strong>43 €</strong></td></tr>
+          <tr><td>15 – 20 kg</td><td><strong>48 €</strong></td></tr>
+        </table>
+        <p class="note" data-i18n="versand.ua.note">Lieferzeit: 3–6 Wochen ab Versanddatum. Maximale Paketgröße: 60×60×90 cm.</p>
+      </div>
+
+      <div class="country-card">
+        <h3>🇰🇬 <span data-i18n="dest.kyrgyzstan">Kirgisistan</span></h3>
+        <table class="price-table">
+          <tr><th data-i18n="versand.weight">Gewicht</th><th data-i18n="versand.price">Preis</th></tr>
+          <tr><td><span data-i18n="versand.upto">bis</span> 8 kg</td><td><strong>41,92 €</strong></td></tr>
+          <tr><td>8 – 25 kg</td><td><strong>3,99 € / kg</strong></td></tr>
+        </table>
+        <p class="note" data-i18n="versand.kg.note">Zzgl. 10 € Bearbeitungsgebühr pro Paket. Pakete unter 8 kg werden wie 8 kg berechnet. Empfohlene Größe: 60×60×90 cm.</p>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <h4 data-i18n="versand.customs.title">💡 Wichtig: Maximaler Zollwert pro Empfänger</h4>
+      <p data-i18n-html="versand.customs.desc">
+        <strong>Russland & Kasachstan:</strong> Gesamtwert der Sendung max. 200 € pro Empfänger.<br />
+        <strong>Ukraine:</strong> max. 100 € pro Paket, Lebensmittel max. 10 kg pro Sendung.<br />
+        <strong>Kirgisistan:</strong> max. 199 € pro Paket.<br />
+        Bei Überschreitung können beim Empfänger Zollgebühren anfallen.
+      </p>
+    </div>
+
+    <h2 data-i18n="versand.declaration.title">Die Zollerklärung (CN23 / Lieferschein)</h2>
+    <p style="color:var(--text);margin-bottom:1rem;max-width:760px" data-i18n="versand.declaration.desc">
+      Jedes Paket benötigt eine ausgefüllte Zollerklärung. Geben Sie darin den genauen Inhalt
+      (z. B. „Kleidung", „Süßwaren", „Bücher" – keine pauschalen Begriffe wie „Geschenk"), die Menge,
+      das Gewicht und den geschätzten Warenwert pro Artikel an. Empfänger- und Absenderadresse müssen
+      vollständig und korrekt sein. Unser Team hilft Ihnen gerne direkt vor Ort beim Ausfüllen.
+    </p>
+    <div class="info-box" style="background:var(--bg-gray);border-left-color:var(--secondary)">
+      <h4 data-i18n="versand.downloads.title">📄 Vordrucke zum Download</h4>
+      <p>
+        <a href="https://itp24.com/web/api/doc/repository/Doc/price_paket_20241111.pdf" target="_blank" rel="noopener" style="color:var(--primary);font-weight:600" data-i18n="versand.downloads.price">Aktuelle Preisliste (PDF) →</a><br />
+        <a href="https://itp24.com/web/api/doc/repository/Doc/cn23-0407.pdf" target="_blank" rel="noopener" style="color:var(--primary);font-weight:600" data-i18n="versand.downloads.cn23">Zollerklärung / Lieferschein (PDF) →</a>
+      </p>
+    </div>
+
+    <h2 data-i18n="versand.forbidden.title">Was darf nicht versendet werden?</h2>
+    <p style="color:var(--text);margin-bottom:1rem" data-i18n="versand.forbidden.intro">Neben offensichtlichen Dingen wie Waffen, Drogen und Schmuck ist der Versand folgender Artikel verboten:</p>
+    <ul class="forbidden-list">
+      <li data-i18n="versand.f1">Waffen, Waffenteile und Munition</li>
+      <li data-i18n="versand.f2">Alkohol, Ethylalkohol und Bier</li>
+      <li data-i18n="versand.f3">Tabakwaren und Rauchmischungen</li>
+      <li data-i18n="versand.f4">Betäubungsmittel und psychotrope Substanzen</li>
+      <li data-i18n="versand.f5">Giftstoffe und gefährliche Abfälle</li>
+      <li data-i18n="versand.f6">Radioaktive Materialien</li>
+      <li data-i18n="versand.f7">Lebende Tiere (außer Bienen, Blutegel, Seidenraupen)</li>
+      <li data-i18n="versand.f8">Pflanzen und Samen jeder Art</li>
+      <li data-i18n="versand.f9">Verderbliche Lebensmittel</li>
+      <li data-i18n="versand.f10">Edelsteine, Rohdiamanten (außer Schmuck)</li>
+      <li data-i18n="versand.f11">Menschliche Organe, Blut und Blutprodukte</li>
+      <li data-i18n="versand.f12">Kulturgüter und Antiquitäten</li>
+      <li data-i18n="versand.f13">Pornografisches oder extremistisches Material</li>
+      <li data-i18n="versand.f14">Geräte zur verdeckten Informationsbeschaffung</li>
+    </ul>
+    <p style="font-size:.85rem;color:var(--text-muted);margin-top:1rem" data-i18n="versand.forbidden.note">
+      Zusätzliche, länderspezifische Einfuhrbeschränkungen des Empfängerlandes sind zu beachten.
+      Bei Fragen zu einem bestimmten Artikel sprechen Sie uns vorab gerne an.
+    </p>
+  </div>
+</section>
+
+<section class="svc-section" style="background:var(--bg-gray)">
+  <div class="container">
+    <div class="cta-box">
+      <h3 data-i18n="versand.cta.title">Fragen zum Paketversand?</h3>
+      <p data-i18n="versand.cta.desc">Unser Team berät Sie gerne persönlich zu Preisen, Inhalt und Zollerklärung.</p>
+      <div class="cta-buttons">
+        <a href="https://wa.me/4915211554189" target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg" data-i18n="cta.whatsapp">💬 WhatsApp schreiben</a>
+        <a href="tel:+49308857660" class="btn btn--primary btn--lg">📞 +49 (0)30 885766-0</a>
+        <a href="mailto:info@itp24.com" class="btn btn--outline btn--lg" data-i18n="cta.email">✉ E-Mail senden</a>
+      </div>
+      <p style="margin-top:1.5rem;font-size:.85rem" data-i18n="cta.footer">📍 Landsberger Allee 171, 10369 Berlin &nbsp;|&nbsp; Büro: Mo–Fr 10–18 Uhr, Sa 10–14 Uhr</p>
+      <p style="margin-top:.5rem;font-size:.8rem;color:#34d399;font-weight:600" data-i18n="booking.hours247">WhatsApp & Instagram: rund um die Uhr, 7 Tage die Woche</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" style="padding-top:2rem">
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p data-i18n="footer.rights">© 2024 Reise Center Berlin – itp24.com. Alle Rechte vorbehalten.</p>
+      <div class="footer__links">
+        <a href="impressum.html" data-i18n="footer.impressum">Impressum</a>
+        <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+</body>
+</html>

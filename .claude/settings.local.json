@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api *)",
+      "WebFetch(domain:api.github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(npx uipro-cli *)",
+      "Bash(claude mcp *)",
+      "Bash(npm install *)",
+      "WebFetch(domain:itp24.com)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(find /tmp /c/Users/kevsh/AppData/Local/Temp -iname \"*.png\" -newermt \"-10 minutes\")",
+      "Read(//c/Users/kevsh/Downloads/**)",
+      "Bash(cp \"/c/Users/kevsh/Downloads/logo.png\" \"/c/Users/kevsh/Downloads/WEbsite/images/logo.png\" && echo done)",
+      "Bash(cd \"/c/Users/kevsh/Downloads/WEbsite\" && grep -n 'btn--outline btn--sm\" onclick\\\\|btn--primary btn--full\" onclick' index.html)",
+      "WebFetch(domain:de.visa-gus.de)",
+      "WebFetch(domain:paket.russ-post.com)",
+      "Bash(curl -sL --max-time 15 \"http://de.visa-gus.de/\")",
+      "Bash(curl -sL --max-time 15 \"http://de.visa-gus.de/russland.php\")",
+      "Bash(curl -sL --max-time 15 \"http://de.visa-gus.de/kasachstan.php\")",
+      "Bash(curl -sL --max-time 15 \"http://de.visa-gus.de/weissrussland.php\")",
+      "Bash(curl -sL --max-time 15 \"http://paket.russ-post.com/price.html\")",
+      "Bash(curl -sL --max-time 15 \"http://paket.russ-post.com/info/\")",
+      "Bash(grep -v \"^$\")",
+      "Bash(curl -sL --max-time 15 \"http://paket.russ-post.com/info/pakete/36-info-4.html\")",
+      "Bash(curl -sL --max-time 15 \"http://paket.russ-post.com/info/pakete/1235-primer-zapolnenija-pochtovoj-kvitancii.html\")",
+      "Bash(curl -sL --max-time 15 \"http://paket.russ-post.com/info/pakete/1234-ogranichenija-po-obschej-tamozhennoj-stoimosti-posylki.html\")",
+      "Bash(npx --yes vercel --version)",
+      "Bash(npx --yes vercel link --yes)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
